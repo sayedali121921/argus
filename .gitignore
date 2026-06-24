@@ -1,0 +1,10 @@
+# Build directories
+obj/
+bin/
+
+# IDE/OS files
+.vscode/
+.DS_Store
+
+# Output certificates
+argus_report_*.json
